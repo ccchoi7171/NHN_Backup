@@ -1,0 +1,54 @@
+# HRVO environment requirements
+# Verified against the working `HRVO` conda env on 2026-05-14.
+#
+# This repo's current HRVO setup reuses an externally provided NVIDIA GPU stack
+# through `/usr/local/lib/python3.12/dist-packages`. Those packages are NOT
+# installed by this requirements file:
+#   - torch==2.8.0a0+5228986c39.nv25.06
+#   - torchvision==0.22.0a0+95f10a4e
+#   - flash_attn==2.7.4.post1
+#   - transformer_engine
+#
+# ffmpeg CLI is also required. In our working setup it was installed via conda:
+#   conda create -n HRVO python=3.12 pip ffmpeg
+#
+# Recommended installation order:
+#   1) prepare a compatible CUDA/NVIDIA torch stack (or expose the same system stack)
+#   2) pip install -r requirements.txt
+#   3) pip install -e ./diffsynth --no-deps
+#
+# SAM-backed Wan LayoutAttn update notes:
+#   - `segment-anything` provides the frozen SAM encoder used by the new layout path
+#   - the backend intentionally stays on original SAM for the current framewise dense
+#     image-embedding contract; official SAM 2 materials do not yet establish a better
+#     frozen embedding path for this exact use, while SAM 2 adds config/runtime overhead
+#   - `opencv-python-headless` is retained for other repo utilities; it is not a requirement
+#     of the current SAM framewise embedding path itself
+#   - `datasets==4.8.5` now requires `pyarrow>=21.0.0`
+#   - on HRVO setups that expose `/usr/local/lib/python3.12/dist-packages`,
+#     `pyarrow 19.x` may already be visible; in that case install with:
+#       pip install --ignore-installed pyarrow==21.0.0
+
+accelerate==1.13.0
+av==17.0.1
+datasets==4.8.5
+einops==0.8.1
+ftfy==6.3.1
+GitPython==3.1.50
+huggingface-hub==0.36.2
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+modelscope==1.36.3
+pandas==2.2.3
+opencv-python-headless==4.10.0.84
+peft==0.19.1
+Pillow==11.2.1
+protobuf==4.24.4
+pyarrow==21.0.0
+safetensors==0.5.3
+segment-anything==1.0
+sentencepiece==0.2.1
+tokenizers==0.21.4
+tqdm==4.67.1
+transformers==4.52.4
+wandb==0.26.1

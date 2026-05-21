@@ -1,0 +1,11 @@
+wan2_1_ucpe_baseline:
+  status: imported_baseline
+  pipeline: diffsynth.pipelines.wan_video_panshot.WanVideoPipeline
+  model_id: "Wan-AI/Wan2.1-T2V-1.3B"
+  notes: "Preserve upstream UCPE behavior and file-pattern defaults before refactoring."
+
+wan2_2_ti2v_5b:
+  status: compatibility_placeholder
+  pipeline: diffsynth.pipelines.wan_video_panshot.WanVideoPipeline
+  model_id: "Wan-AI/Wan2.2-TI2V-5B"
+  notes: "Do not assume direct compatibility. Verify loader hashes, VAE/text/image embedding requirements, and training-loss path first."

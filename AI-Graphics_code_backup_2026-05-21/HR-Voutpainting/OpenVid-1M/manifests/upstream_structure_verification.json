@@ -1,0 +1,27 @@
+{
+  "source_urls": [
+    "https://huggingface.co/datasets/nkp37/OpenVid-1M",
+    "https://huggingface.co/datasets/nkp37/OpenVid-1M/resolve/main/data/train/OpenVidHD.csv",
+    "https://huggingface.co/datasets/nkp37/OpenVid-1M/resolve/main/OpenVidHD/OpenVidHD.json",
+    "https://github.com/NJU-PCALab/OpenVid-1M",
+    "https://github.com/NJU-PCALab/OpenVid-1M/blob/main/download_scripts/download_OpenVid.py"
+  ],
+  "metadata_files": {
+    "csv": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/OpenVid-1M/metadata/OpenVidHD.csv",
+    "json": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/OpenVid-1M/metadata/OpenVidHD.json"
+  },
+  "part_naming": {
+    "1_14": "OpenVidHD_part_<n>.zip",
+    "15_98": "OpenVidHD_part_<n>_part_aa/_part_ab"
+  },
+  "logical_parts_count": 98,
+  "join_authority": {
+    "caption_authority": "OpenVidHD.csv",
+    "archive_routing_authority": "OpenVidHD.json"
+  },
+  "json_csv_mismatch_count": 14,
+  "mismatch_policy": "skip/log or quarantine unmatched, missing-caption, broken, unsupported, and non-mp4 items; never silently pair",
+  "official_split_detected": false,
+  "split_strategy_used": "deterministic_96_2_2_seed_42",
+  "generated_at": "2026-05-01T10:41:21Z"
+}

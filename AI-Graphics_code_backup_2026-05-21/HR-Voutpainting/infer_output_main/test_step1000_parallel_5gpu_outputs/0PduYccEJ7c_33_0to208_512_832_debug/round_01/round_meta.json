@@ -1,0 +1,66 @@
+{
+  "geometry_authority": "diffsynth.pipelines.wan_video_outpaint_geometry",
+  "fit_meta": {
+    "source_size_hw": [
+      800,
+      1376
+    ],
+    "canvas_size_hw": [
+      1088,
+      1920
+    ],
+    "resized_size_hw": [
+      800,
+      1376
+    ],
+    "fit_scale": 1.0,
+    "placed_window": {
+      "top": 144,
+      "left": 272,
+      "height": 800,
+      "width": 1376,
+      "bottom": 944,
+      "right": 1648
+    }
+  },
+  "tile_count_total": 15,
+  "tile_count_used": 15,
+  "anchor_window": {
+    "top": 144,
+    "left": 272,
+    "height": 800,
+    "width": 1376,
+    "bottom": 944,
+    "right": 1648
+  },
+  "layout_tokens_pre_rre_shape": [
+    1,
+    64,
+    1536
+  ],
+  "layout_spatial_fine_shape": [
+    1,
+    20736,
+    1536
+  ],
+  "layout_spatial_coarse_shape": [
+    1,
+    5184,
+    1536
+  ],
+  "layout_spatial_grid_hw": [
+    16,
+    16
+  ],
+  "layout_contract_version": 2,
+  "relative_position_mode": "anchor_top_left_minus_target_top_left",
+  "tile_merge_policy": "gaussian_weighted_normalized_after_tile_step",
+  "seam_sync_strength": 0.5,
+  "skip_empty_tiles": false,
+  "round_id": 1,
+  "canvas_size_hw": [
+    1088,
+    1920
+  ],
+  "world_size": 1
+}

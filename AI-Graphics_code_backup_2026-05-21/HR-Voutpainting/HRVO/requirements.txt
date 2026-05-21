@@ -1,0 +1,15 @@
+torch
+torchvision
+einops
+transformers
+modelscope
+huggingface_hub
+safetensors
+imageio
+imageio-ffmpeg
+Pillow
+opencv-python
+numpy
+tqdm
+pytest
+wandb

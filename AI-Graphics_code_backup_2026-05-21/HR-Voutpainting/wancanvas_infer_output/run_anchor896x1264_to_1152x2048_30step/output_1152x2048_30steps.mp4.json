@@ -1,0 +1,112 @@
+{
+  "source_video": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/wancanvas_infer_output/input/06_anchor_window_896x1264.mp4",
+  "clip_start": 0,
+  "num_frames": 81,
+  "source_probe": {
+    "width": 1264,
+    "height": 896,
+    "num_frames": 81,
+    "fps": 29.97
+  },
+  "rounds": [
+    {
+      "fit_meta": {
+        "source_size_hw": [
+          896,
+          1264
+        ],
+        "canvas_size_hw": [
+          1024,
+          1664
+        ],
+        "resized_size_hw": [
+          896,
+          1264
+        ],
+        "fit_scale": 1.0,
+        "placed_window": {
+          "top": 64,
+          "left": 192,
+          "height": 896,
+          "width": 1264,
+          "bottom": 960,
+          "right": 1456
+        }
+      },
+      "tile_count_total": 12,
+      "tile_count_used": 12,
+      "anchor_window": {
+        "top": 64,
+        "left": 192,
+        "height": 896,
+        "width": 1264,
+        "bottom": 960,
+        "right": 1456
+      },
+      "layout_tokens_shape": [
+        1,
+        64,
+        1536
+      ],
+      "round_id": 0,
+      "canvas_size_hw": [
+        1024,
+        1664
+      ],
+      "world_size": 8
+    },
+    {
+      "fit_meta": {
+        "source_size_hw": [
+          1024,
+          1664
+        ],
+        "canvas_size_hw": [
+          1152,
+          2048
+        ],
+        "resized_size_hw": [
+          1024,
+          1664
+        ],
+        "fit_scale": 1.0,
+        "placed_window": {
+          "top": 64,
+          "left": 192,
+          "height": 1024,
+          "width": 1664,
+          "bottom": 1088,
+          "right": 1856
+        }
+      },
+      "tile_count_total": 15,
+      "tile_count_used": 15,
+      "anchor_window": {
+        "top": 64,
+        "left": 192,
+        "height": 1024,
+        "width": 1664,
+        "bottom": 1088,
+        "right": 1856
+      },
+      "layout_tokens_shape": [
+        1,
+        64,
+        1536
+      ],
+      "round_id": 1,
+      "canvas_size_hw": [
+        1152,
+        2048
+      ],
+      "world_size": 8
+    }
+  ],
+  "output_path": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/wancanvas_infer_output/run_anchor896x1264_to_1152x2048_30step/output_1152x2048_30steps.mp4",
+  "output_fps": 29.97,
+  "world_size": 8,
+  "tile_batch_size_per_device": 1,
+  "effective_parallel_tiles": 8,
+  "skip_empty_tiles": false,
+  "skip_empty_tiles_guidance": "Recommended for small smoke/source-near expansion. For large canvas / multi-round / 9x expansion, disabling skip_empty_tiles is often safer."
+}

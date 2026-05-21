@@ -1,0 +1,18 @@
+{
+  "sample": "0Dn9myEcMAM_13_39to311_512_832",
+  "prompt_file": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/infer_output_main/test/0Dn9myEcMAM_13_39to311_512_832.txt",
+  "raw_output": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/infer_output_main/_tmp_dryrun_one_sample/0Dn9myEcMAM_13_39to311_512_832/vace_output_raw.mp4",
+  "boxed_output": "/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/HR-Voutpainting/infer_output_main/_tmp_dryrun_one_sample/0Dn9myEcMAM_13_39to311_512_832/vace_output_boxed.mp4",
+  "box": {
+    "x0": 302,
+    "y0": 126,
+    "x1": 529,
+    "y1": 353,
+    "w": 227,
+    "h": 227
+  },
+  "num_frames": 81,
+  "steps": 1,
+  "cfg": 5.0,
+  "model_id": "Wan-AI/Wan2.1-VACE-1.3B"
+}
