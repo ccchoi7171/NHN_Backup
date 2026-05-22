@@ -1,0 +1,20 @@
+source=/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/random_sampling_ver3.csv
+output=/NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/diffsynth_wan_VR180/train_abal.csv
+source_rows=144000
+output_rows=144000
+unique_clip_names=144000
+duplicate_source_clip_names=0
+duplicate_cache_clip_names=0
+status_counts:
+  inlier: 76776
+  outlier: 67224
+cache_file_counts_scanned:
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/cache: 62162
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/cache2: 14614
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/outlier_cache: 81838
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/outlier_cache2: 56095
+selected_rows_by_cache_dir:
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/cache: 62162
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/cache2: 14614
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/outlier_cache: 11129
+  /NHNHOME/WORKSPACE/0526040032_A/AI-Graphics/Stereoscopic/repos/KCGS/dataset/outlier_cache2: 56095
