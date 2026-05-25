@@ -93,6 +93,25 @@ require_file() {
   fi
 }
 
+ensure_entrypoint() {
+  require_file "$INFER_ENTRYPOINT"
+}
+
+ensure_prompt_assets() {
+  ensure_entrypoint
+  require_dir "$CAPTION_DIR"
+  mkdir -p "$OUTPUT_DIR"
+}
+
+ensure_infer_assets() {
+  ensure_prompt_assets
+  require_dir "$TRAIN_RUN_DIR"
+  require_file "$LORA_PATH"
+  require_dir "$LOCAL_WAN21_MODEL_ROOT"
+  require_dir "$TOKENIZER_PATH"
+  mkdir -p "$OUTPUT_DIR/logs"
+}
+
 print_config() {
   cat <<EOF
 [stereo_infer] run_name=$RUN_NAME
@@ -145,17 +164,9 @@ build_base_cmd() {
   )
 }
 
-require_file "$ROOT/local/vr180/env.sh"
-require_file "$INFER_ENTRYPOINT"
-require_dir "$TRAIN_RUN_DIR"
-require_file "$LORA_PATH"
-require_dir "$CAPTION_DIR"
-require_dir "$LOCAL_WAN21_MODEL_ROOT"
-require_dir "$TOKENIZER_PATH"
-mkdir -p "$OUTPUT_DIR/logs"
-
 case "$MODE" in
   infer)
+    ensure_infer_assets
     print_config
     build_base_cmd BASE_CMD
     for ((gpu=0; gpu<NUM_GPUS; gpu++)); do
@@ -170,6 +181,7 @@ case "$MODE" in
     print_config
     ;;
   print-prompts)
+    ensure_prompt_assets
     build_base_cmd BASE_CMD
     "${BASE_CMD[@]}" --print_selection_only
     ;;
